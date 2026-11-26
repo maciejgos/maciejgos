@@ -1,5 +1,3 @@
-<img align="right" width="160" src="https://raw.githubusercontent.com/maciejgos/maciejgos/main/photo.jpg" alt="Maciej Gos" />
-
 # Maciej Gos
 
 I design software systems and explore how AI changes the way we build them.
